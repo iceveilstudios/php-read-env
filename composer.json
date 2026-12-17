@@ -1,5 +1,5 @@
 {
-    "name": "iceveil/icv-env",
+    "name": "iceveilstudios/icv-env",
     "description": "Leitor de variáveis de ambiente (.env) em PHP puro, sem dependências. Feito para funcionar em hospedagens compartilhadas limitadas.",
     "type": "library",
     "license": "MIT",
